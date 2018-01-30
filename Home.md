@@ -1,3 +1,3 @@
 Welcome to the gene_descriptions wiki!
 
-[page](page)
+[page_test](page_test)
