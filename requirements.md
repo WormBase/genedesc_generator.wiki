@@ -20,9 +20,9 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 
 ### Gene data
 *Fetch gene IDs file: 
-*Example:</ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz>
-*Ignore dead genes
-*Ignore pseudogenes
+*Example:</ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz>  
+*Ignore dead genes  
+*Ignore pseudogenes  
 *Use only live genes
 
 ### Architecture
