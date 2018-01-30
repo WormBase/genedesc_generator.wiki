@@ -1,15 +1,31 @@
-#Requirements
-### WormBase release and data files release version
+### Variables
+* WormBase release version
+* Data files release version
+* Species (in configuration file)
+* project ID
+
+c_elegans	PRJNA13758	Caenorhabditis elegans	
+c_briggsae	PRJNA10731	Caenorhabditis briggsae	Cbr
+p_pacificus	PRJNA12644	Pristionchus pacificus	Ppa
+b_malayi	PRJNA10729	Brugia malayi	        Bma
+o_volvulus	PRJEB513	Onchocerca volvulus	Ovo
+c_brenneri	PRJNA20035	Caenorhabditis brenneri	Cbn
+c_japonica	PRJNA12591	Caenorhabditis japonica	Cjp
+c_remanei	PRJNA53967	Caenorhabditis remanei	Cre
+s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 
 * Specify WB production release number (is the WB release for which descriptions are being generated)
 * Specify release number of data files (usually one behind production release)
 * URL for raw data files: ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/
 
 *Fetch gene IDs file: /ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz
+*Ignore dead genes
+*Ignore pseudogenes
+*Use only live genes
 
-
-# Architecture
-### Data fetcher
+### Architecture
+* Data fetcher object/class
+* Function: get_gene_data
 
 
 
