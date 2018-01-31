@@ -30,9 +30,14 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 *Example:  
 <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
 *Reading the above file for the following columns:  
-**Column 2: GeneID
+ *Column 2: GeneID  
+ *
+
 
 
 ### Architecture
 * Object/class: DataFetcher
-* Has Function: get_gene_data
+* Functions: get_gene_data  
+get_go_data
+read_go_data
+
