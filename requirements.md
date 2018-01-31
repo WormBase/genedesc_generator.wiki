@@ -29,14 +29,14 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 * Fetch GO data from the EBI FTP site  
 * Example:  
 <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
-* Reading the above file for the following columns:  
-* Column 2: GeneID    
-* Column 4: Qualifier    
-* Column 5: GO ID  
-* Column 6: Reference
-* Column 7: Evidence code  
-* Column 8: With (or) From
-* Column 9: Aspect  
+* Read the above file for the following columns:  
+* * Column 2: GeneID    
+* * Column 4: Qualifier    
+* * Column 5: GO ID  
+* * Column 6: Reference
+* * Column 7: Evidence code  
+* * Column 8: With (or) From
+* * Column 9: Aspect    
 * * Column 16: Annotation Extension  
 
 
@@ -47,4 +47,5 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 * Functions: get_gene_data  
 get_go_data
 read_go_data
+read_go_ontology
 
