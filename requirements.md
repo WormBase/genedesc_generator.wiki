@@ -37,7 +37,7 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 * Column 7: Evidence code  
 * Column 8: With (or) From
 * Column 9: Aspect  
-* Column 16: Annotation Extension  
+* * Column 16: Annotation Extension  
 
 
 
