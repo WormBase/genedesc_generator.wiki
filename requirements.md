@@ -19,19 +19,26 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 * URL for raw data files: <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/>
 
 ### Gene data
-*Fetch gene IDs file from the EBI FTP site: 
-*Example:</ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz>  
-*Ignore dead genes  
-*Ignore pseudogenes  
-*If CGC name is not present use sequence name
+* Fetch gene IDs file from the EBI FTP site: 
+* Example:</ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz>  
+* Ignore dead genes  
+* Ignore pseudogenes  
+* If CGC name is not present use sequence name
 
 ### GO data
-*Fetch GO data from the EBI FTP site  
-*Example:  
+* Fetch GO data from the EBI FTP site  
+* Example:  
 <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
-*Reading the above file for the following columns:  
- *Column 2: GeneID  
- *
+* Reading the above file for the following columns:  
+* Column 2: GeneID    
+* Column 4: Qualifier    
+* Column 5: GO ID  
+* Column 6: Reference
+* Column 7: Evidence code  
+* Column 8: With (or) From
+* Column 9: Aspect  
+* Column 16: Annotation Extension  
+
 
 
 
