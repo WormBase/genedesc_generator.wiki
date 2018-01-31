@@ -45,7 +45,7 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 ### Architecture
 * Object/class: DataFetcher
 * Functions: get_gene_data  
-get_go_data
-read_go_data
-read_go_ontology
+get_go_data  
+read_go_data  
+read_go_ontology  
 
