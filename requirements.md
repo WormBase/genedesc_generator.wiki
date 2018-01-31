@@ -5,15 +5,15 @@
 * Project ID of species
 
 c_elegans	PRJNA13758	Caenorhabditis elegans  	
-c_briggsae	PRJNA10731	Caenorhabditis briggsae	Cbr    
-p_pacificus	PRJNA12644	Pristionchus pacificus	Ppa  
-b_malayi	PRJNA10729	Brugia malayi	        Bma  
-o_volvulus	PRJEB513	Onchocerca volvulus	Ovo  
-c_brenneri	PRJNA20035	Caenorhabditis brenneri	Cbn  
-c_japonica	PRJNA12591	Caenorhabditis japonica	Cjp  
-c_remanei	PRJNA53967	Caenorhabditis remanei	Cre  
-s_ratti	        PRJEB125	Strongyloides ratti	SRAE  
-
+c_briggsae	PRJNA10731	Caenorhabditis briggsae	   
+p_pacificus	PRJNA12644	Pristionchus pacificus 
+b_malayi	PRJNA10729	Brugia malayi	       
+o_volvulus	PRJEB513	Onchocerca volvulus	 
+c_brenneri	PRJNA20035	Caenorhabditis brenneri	  
+c_japonica	PRJNA12591	Caenorhabditis japonica	  
+c_remanei	PRJNA53967	Caenorhabditis remanei	 
+s_ratti	        PRJEB125	Strongyloides ratti  
+ 
 * Specify WB production release number (is the WB release for which descriptions are being generated)
 * Specify release number of data files (usually one behind production release)
 * URL for raw data files: <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/>
