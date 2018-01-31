@@ -26,10 +26,10 @@ s_ratti	        PRJEB125	Strongyloides ratti	SRAE
 *If CGC name is not present use sequence name
 
 ### GO data
-*Fetch GO data from the EBI FTP site
-*Example:
-<ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>
-*Reading the above file for the following columns:
+*Fetch GO data from the EBI FTP site  
+*Example:  
+<ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
+*Reading the above file for the following columns:  
 **Column 2: GeneID
 
 
