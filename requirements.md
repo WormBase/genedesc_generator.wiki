@@ -30,14 +30,19 @@ s_ratti	        PRJEB125	Strongyloides ratti
 * Example:  
 <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
 * Read the above file for the following columns:  
- * * Column 2: GeneID    
- * * Column 4: Qualifier    
- * * Column 5: GO ID  
+* * Column 2: GeneID    
+* * Column 4: Qualifier    
+* * Column 5: GO ID  is translated to name using gene_ontology.obo file
 * * Column 6: Reference
 * * Column 7: Evidence code  
 * * Column 8: With (or) From
 * * Column 9: Aspect    
 * * Column 16: Annotation Extension  
+
+Evidence code priority:
+Within each aspect (M, P and C):  
+-For identical GO terms the priority list of experimental evidence codes is (  
+-
 
 
 
