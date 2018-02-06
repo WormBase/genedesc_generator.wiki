@@ -18,14 +18,14 @@ s_ratti	        PRJEB125	Strongyloides ratti
 * Specify release number of data files (usually one behind production release)
 * URL for raw data files: <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/>
 
-### Gene data
+## Gene data
 * Fetch gene IDs file from the EBI FTP site: 
 * Example:</ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.geneIDs.txt.gz>  
 * Ignore dead genes  
 * Ignore pseudogenes  
 * If CGC name is not present use sequence name
 ---
-### GO data
+## GO data
 * Fetch GO data from the EBI FTP site  
 * Example:  
 <ftp://ftp.ebi.ac.uk/pub/databases/wormbase/releases/WS263/species/c_elegans/PRJNA13758/annotation/c_elegans.PRJNA13758.WS263.go_annotations.gaf.gz>  
