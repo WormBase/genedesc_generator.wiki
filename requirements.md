@@ -53,7 +53,7 @@ Within each aspect (M, P and C):
 
 Include all evidence codes for non-redundant molecular function terms, both experimental and all the others
 
-### Sentence template for molecular function  
+### Sentence templates for molecular function  
 **For GO terms with experimental evidence codes:**  
 \<Gene> exhibits <MF term>; 
 
@@ -63,11 +63,13 @@ Include all evidence codes for non-redundant molecular function terms, both expe
 If both experimental and other evidence codes are present concatenate as:      
 \<Gene> exhibits \<MF term1>, \<MF term2> and \<MF term3>, and is predicted to have \<MF term4>, \<MF term5> and \<MF term6> based on sequence-based and phylogenetic analyses and protein domain information.
 
-prefix = exhibits  
-postfix = based on sequence-based analysis  
-          based on phylogenetic analysis  
-          based on protein domain information
-  
+### Phrases used
+1. prefix phrase:  
+*exhibits  
+2. postfix phrase:  
+*based on sequence-based analysis    
+*based on phylogenetic analysis     
+*based on protein domain information
 ---
 ### Rules
 Rule 1: Order the GO terms with experimental evidence codes first, followed by GO terms with other evidence codes.  
