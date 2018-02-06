@@ -39,10 +39,39 @@ s_ratti	        PRJEB125	Strongyloides ratti
 * * Column 9: Aspect    
 * * Column 16: Annotation Extension  
 
-Evidence code priority:
+### Order of GO  
+Molecular Function - F  
+Biological Process - P  
+Cellular Component - C  
+ 
+### Choosing GO terms based on Evidence code priority:
 Within each aspect (M, P and C):  
 -For identical GO terms the priority list of experimental evidence codes is (  
--
+-For non-identical GO terms, the priority list of evidence codes is by evidence groups:    
+1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP, IC; all are equal, if all of these absent, then  
+2. Sequence-based analysis- (ISS, ISO, ISA, ISM IGC); Phylogenetic analysis (IBA, IBD) and electronic evidence codes - IEA.
+
+Include all evidence codes for non-redundant molecular function terms, both experimental and all the others
+
+### Sentence template for molecular function  
+**For GO terms with experimental evidence codes:**  
+\<Gene> exhibits <MF term>; 
+
+**For all other evidence codes:**  
+\<Gene> is predicted to have \<MF term> based on sequence-based analysis, phylogenetic analysis and protein domain information;  
+
+If both experimental and other evidence codes are present concatenate as:      
+\<Gene> exhibits \<MF term> and is predicted to have \<MF term> based on sequence-based and phylogenetic analyses and protein domain information.
+
+prefix = exhibits  
+postfix = based on ....  
+
+### Rules
+Rule 1: Order the GO terms with experimental evidence codes first, followed by GO terms with other evidence codes.  
+Rule 2: Ignore all GO terms with the tag 'is_obsolete: true'   
+Rule 3: Exclusion list:  
+Ignore the term 'protein binding'  
+Ignore the term 'binding'  
 
 
 
