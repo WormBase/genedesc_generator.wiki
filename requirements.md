@@ -24,7 +24,7 @@ s_ratti	        PRJEB125	Strongyloides ratti
 * Ignore dead genes  
 * Ignore pseudogenes  
 * If CGC name is not present use sequence name
-
+---
 ### GO data
 * Fetch GO data from the EBI FTP site  
 * Example:  
@@ -38,7 +38,7 @@ s_ratti	        PRJEB125	Strongyloides ratti
 * * Column 8: With (or) From
 * * Column 9: Aspect    
 * * Column 16: Annotation Extension  
-
+---
 ### Order of GO  
 Molecular Function - F  
 Biological Process - P  
@@ -58,14 +58,17 @@ Include all evidence codes for non-redundant molecular function terms, both expe
 \<Gene> exhibits <MF term>; 
 
 **For all other evidence codes:**  
-\<Gene> is predicted to have \<MF term> based on sequence-based analysis, phylogenetic analysis and protein domain information;  
+\<Gene> is predicted to have \<MF term1>, \<MF term2> and \<MF term3> based on sequence-based analysis, phylogenetic analysis and protein domain information;  
 
 If both experimental and other evidence codes are present concatenate as:      
-\<Gene> exhibits \<MF term> and is predicted to have \<MF term> based on sequence-based and phylogenetic analyses and protein domain information.
+\<Gene> exhibits \<MF term1>, \<MF term2> and \<MF term3>, and is predicted to have \<MF term4>, \<MF term5> and \<MF term6> based on sequence-based and phylogenetic analyses and protein domain information.
 
 prefix = exhibits  
-postfix = based on ....  
-
+postfix = based on sequence-based analysis  
+          based on phylogenetic analysis  
+          based on protein domain information
+  
+---
 ### Rules
 Rule 1: Order the GO terms with experimental evidence codes first, followed by GO terms with other evidence codes.  
 Rule 2: Ignore all GO terms with the tag 'is_obsolete: true'   
