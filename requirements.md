@@ -46,10 +46,11 @@ Cellular Component - C
  
 ### Choosing GO terms based on Evidence code priority:
 Within each aspect (M, P and C):  
--For identical GO terms the priority list of experimental evidence codes is (  
+-For identical GO terms the priority list of experimental evidence codes is  
 -For non-identical GO terms, the priority list of evidence codes is by evidence groups:    
 1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP, IC; all are equal, if all of these absent, then  
-2. Sequence-based analysis- (ISS, ISO, ISA, ISM IGC); Phylogenetic analysis (IBA, IBD) and electronic evidence codes - IEA.
+2. Sequence-based analysis- (ISS, ISO, ISA, ISM IGC) and Phylogenetic analysis (IBA, IBD)
+3. Electronic evidence codes - IEA.
 
 Include all evidence codes for non-redundant molecular function terms, both experimental and all the others
 
@@ -77,9 +78,6 @@ Rule 2: Ignore all GO terms with the tag 'is_obsolete: true'
 Rule 3: Exclusion list:  
 Ignore the term 'protein binding'  
 Ignore the term 'binding'  
-
-
-
 
 ### Architecture
 * Object/class: DataFetcher
