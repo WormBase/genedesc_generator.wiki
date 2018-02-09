@@ -44,14 +44,22 @@ Molecular Function - F
 Biological Process - P  
 Cellular Component - C  
  
+### GO terms to exclude
+1. Root terms
+2. If Column 4, Qualifier=NOT, ignore that row
+3. Binding
+4. Protein binding
+
 ### Choosing GO terms based on Evidence code priority:
 Within each aspect (M, P and C):  
 -For identical GO terms the priority list of experimental evidence codes is  
 -For non-identical GO terms, the priority list of evidence codes is by evidence groups:    
-1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP, IC; all are equal, if all of these absent, then  
-2. Sequence-based analysis- (ISS, ISO, ISA, ISM IGC) and Phylogenetic analysis (IBA, IBD)
-3. Electronic evidence codes - IEA.
+1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP; all are equal, if all of these absent, then  
+2. Phylogenetic evidence codes - IBA, IBD if absent then
+3. Sequence-based analysis - ISS, ISO, ISA, ISM IGC if absent then
+3. Electronic evidence codes - Use IEA with InterPro IDs in the 'with (column 7)' column of GAF
 
+Ignore evidence codes: IC
 Include all evidence codes for non-redundant molecular function terms, both experimental and all the others
 
 ### Sentence templates for molecular function  
