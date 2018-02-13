@@ -49,18 +49,25 @@ Cellular Component - C
 2. If Column 4, Qualifier=NOT, ignore that row
 3. Binding
 4. Protein binding
+This list will probably grow
+
 
 ### Choosing GO terms based on Evidence code priority:
 Within each aspect (M, P and C):  
 -For identical GO terms the priority list of experimental evidence codes is  
+
 -For non-identical GO terms, the priority list of evidence codes is by evidence groups:    
 1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP; all are equal, if all of these absent, then  
 2. Phylogenetic evidence codes - IBA, IBD if absent then
-3. Sequence-based analysis - ISS, ISO, ISA, ISM IGC if absent then
-3. Electronic evidence codes - Use IEA with InterPro IDs in the 'with (column 7)' column of GAF
+3. Sequence-based analysis - ISS, ISO, ISA, ISM  if absent then
+4. Electronic evidence codes - IEA and RCA
+*Use IEA with InterPro IDs in the 'with (column 7)' column of GAF
+*Ignore keyword mapping from UniProt, identified by contributing database
 
-Ignore evidence codes: IC
-Include all evidence codes for non-redundant molecular function terms, both experimental and all the others
+### Evidence codes to be ignored (will not use unless strong reason to do so):
+IC
+IKR
+IRD
 
 ### Sentence templates for molecular function  
 **For GO terms with experimental evidence codes:**  
@@ -86,11 +93,4 @@ Rule 2: Ignore all GO terms with the tag 'is_obsolete: true'
 Rule 3: Exclusion list:  
 Ignore the term 'protein binding'  
 Ignore the term 'binding'  
-
-### Architecture
-* Object/class: DataFetcher
-* Functions: get_gene_data  
-get_go_data  
-read_go_data  
-read_go_ontology  
 
