@@ -45,16 +45,18 @@ Biological Process - P
 Cellular Component - C  
  
 ### GO terms to exclude
-1. Root terms
+1. Root terms: GO:0008150, GO:0003674 and GO:0005575  (biological process, molecular function, cellular component
 2. If Column 4, Qualifier=NOT, ignore that row
-3. Binding
-4. Protein binding
+3. GO terms with the tag 'is_obsolete: true'
+3. Binding (GO:0005488)
+4. Protein binding (GO:0005515)
+5. macromolecular complex binding (GO:0044877)
 This list will probably grow
 
 
 ### Choosing GO terms based on Evidence code priority:
 Within each aspect (M, P and C):  
--For identical GO terms the priority list of experimental evidence codes is  
+-For identical GO terms the priority list of experimental evidence codes is - EXP, IDA, IPI,IMP, IGI, IEP, IBA, IBD, ISS, ISO, ISA, ISM, IEA, RCA
 
 -For non-identical GO terms, the priority list of evidence codes is by evidence groups:    
 1. Experimental - EXP, IDA, IPI, IMP,IGI, IEP; all are equal, if all of these absent, then  
@@ -87,10 +89,8 @@ If both experimental and other evidence codes are present concatenate as:
 *based on phylogenetic analysis     
 *based on protein domain information
 ---
-### Rules
+### Rules for molecular function sentences:
 Rule 1: Order the GO terms with experimental evidence codes first, followed by GO terms with other evidence codes.  
-Rule 2: Ignore all GO terms with the tag 'is_obsolete: true'   
-Rule 3: Exclusion list:  
-Ignore the term 'protein binding'  
-Ignore the term 'binding'  
+   
+  
 
