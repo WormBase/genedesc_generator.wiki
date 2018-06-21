@@ -8,4 +8,6 @@ Welcome to the gene_descriptions wiki!
 ==Non-elegans species==
 [[non_elegans_requirements|requirements]]
 
+==Script Configuration==
+
 [[configuration_file|configuration_file]]
