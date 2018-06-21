@@ -1,3 +1,5 @@
+__TOC__
+
 ==Variables==
 * WormBase release version
 * Data files release version
