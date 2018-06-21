@@ -3,9 +3,9 @@ __TOC__
 Welcome to the gene_descriptions wiki!
 
 ==C. elegans==
-[[requirements|c_elegans_requirements]]
+[[c_elegans_requirements|requirements]]
 
 ==Non-elegans species==
-[[requirements|non_elegans_requirements]]
+[[non_elegans_requirements|requirements]]
 
 [[configuration_file|configuration_file]]
