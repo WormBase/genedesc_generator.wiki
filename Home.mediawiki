@@ -11,3 +11,5 @@ Welcome to the gene_descriptions wiki!
 ==Script Configuration==
 
 [[configuration_file|configuration_file]]
+
+==Meeting minutes==
