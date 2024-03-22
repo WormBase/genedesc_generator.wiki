@@ -12,8 +12,9 @@ Welcome to the gene_descriptions wiki!
 
 [[configuration_file|configuration_file]]
 
-==Examples of data types==
-
+==Examples of data types (from WS293)==
+*Human function data in C. elegans descriptions: act-3, 
+*Human disease implications in C. elegans descriptions: ceh-44, che-11, cht-1, cku-80, clh-3
 ==Meeting minutes==
 ===May 26th, 2023: WS290 descriptions discussion===
 *Use Grafana to keep track of numbers
