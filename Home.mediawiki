@@ -12,6 +12,8 @@ Welcome to the gene_descriptions wiki!
 
 [[configuration_file|configuration_file]]
 
+==Examples of data types==
+
 ==Meeting minutes==
 ===May 26th, 2023: WS290 descriptions discussion===
 *Use Grafana to keep track of numbers
