@@ -12,6 +12,11 @@ Welcome to the gene_descriptions wiki!
 
 [[configuration_file|configuration_file]]
 
+==Workflow as of WS294==
+1. For C. elegans genes:
+*Human orthologs with the most number of prediction methods reported by WormBase were selected and the associated molecular activity and disease implication was included in the C. elegans gene summary. 
+*These statements are transferred to the gene summary only when GO data are not present.
+
 ==Examples of data types (from WS293)==
 *Human function data in C. elegans descriptions: act-3, wdr-54, gipc-1, soem-1,wac-1.2, osgn-1, elk-1, tres-1
 *Human disease implications in C. elegans descriptions: ceh-44, che-11, cht-1, cku-80, clh-3
