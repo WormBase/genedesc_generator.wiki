@@ -12,10 +12,22 @@ Welcome to the gene_descriptions wiki!
 
 [[configuration_file|configuration_file]]
 
-==Workflow as of WS294==
-1. For C. elegans genes:
-*Human orthologs with the most number of prediction methods reported by WormBase were selected and the associated molecular activity and disease implication was included in the C. elegans gene summary. 
-*These statements are transferred to the gene summary only when GO data are not present.
+==New workflow as of WS294==
+1. Data transfer from orthologous genes <br/>
+*For C. elegans genes:
+**Human orthologs with the most number of prediction methods reported by WormBase were selected 
+**The associated molecular activitie/s and disease implication/s of the selected human orthologs are transferred to the C. elegans genes ONLY when NO GO data is present.
+*For non-C. elegans nematode genes:
+**The best orthologs were selected from related nematode species based on the number of prediction methods and the number of GO annotations in WB, and the associated biological processes were included in the summaries. 
+2. Inclusion of large-scale data 
+*Large-scale data such as microarray, tiling array and RNA-seq studies that have been collated and summarized in WormBase are used to generate statements related to gene expression and its regulation by chemicals and other genes. 
+*These statements are included in the gene summary ONLY when there is no GO and expression data 
+3. Inclusion of protein domain data
+*Protein domain data from InterPro in WormBase are used to build additional statements for gene summaries. *These statements are included in the gene summary only when there are no GO and expression data
+
+==Old workflow up to and including WS293==
+*NO GO data: Add large scale expression cluster data (gene expression and regulation by other genes and chemicals)
+*NO disease data: Add human gene molecular activity and protein domain data
 
 ==Examples of data types (from WS293)==
 *Human function data in C. elegans descriptions: act-3, wdr-54, gipc-1, soem-1,wac-1.2, osgn-1, elk-1, tres-1
